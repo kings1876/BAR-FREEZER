@@ -23,7 +23,7 @@ export const BLOG_9 = [
 
 ## Wine fridge for sale: what we list
 
-Our [wine fridges shop](/bar-fridges/wine-fridges/) lists 63 wine fridges and cabinets, from a 30 bottle cellar at $599 to large cabinets at about $10,844. The range covers freestanding upright cabinets, under bench units and dual zone models that also suit beer. Each product page shows the size, listed temperature range and features where the maker publishes them.
+Our [wine fridges shop](/bar-fridges/wine-fridges/) lists 63 wine fridges and cabinets, from a 30 bottle cellar at $599 to large cabinets at about $10,844. The range covers freestanding upright cabinets, under bench units and dual zone models that also suit beer. Each product page shows the size, listed temperature range and features where the maker publishes them. Vintec lists the most with 21 models on our [Vintec brand page](/brands/vintec/), and our [best wine fridge comparison](/guides/best-wine-fridge-australia-compared/) ranks real options by need.
 
 If you are still deciding on layout and size, start with our [wine fridge buying guide](/guides/wine-fridge-buying-guide-australia/). If you already know what you want, the table below compares real models.
 

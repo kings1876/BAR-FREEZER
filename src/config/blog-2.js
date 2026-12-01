@@ -145,7 +145,7 @@ Before you buy a wine fridge Australia wide:
 - confirm dimensions, ventilation and door swing
 - read the warranty and delivery terms
 
-For a combined drinks setup, see our [bar fridge range](/bar-fridges/), and for a venue order ask for a price through the [quote form](/quote/).`
+Ready to compare real models and prices? Our [wine fridge for sale guide](/guides/wine-fridge-for-sale-australia/) lines them up side by side. For a combined drinks setup, see our [bar fridge range](/bar-fridges/), and for a venue order ask for a price through the [quote form](/quote/).`
   },
   {
     title: "Dual Zone Wine Fridge Guide: Is Two Zones Worth It?",
@@ -225,7 +225,7 @@ Before you order:
 - read the warranty terms
 - ask about delivery and installation
 
-If you want a wine cooler for a venue, or several units, send your requirements via the [quote form](/quote/). For the wider range see our [bar fridges](/bar-fridges/).`
+To see dual zone and single zone models with listed prices, read our [wine fridge for sale guide](/guides/wine-fridge-for-sale-australia/). If you want a wine cooler for a venue, or several units, send your requirements via the [quote form](/quote/). For the wider range see our [bar fridges](/bar-fridges/).`
   },
   {
     title: "Chest Freezer for Sale: Sizes and What to Check",

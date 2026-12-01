@@ -17,7 +17,8 @@ export const CATEGORY_COPY: Record<string, { h1: string; intro: string; guide?: 
   },
   '/bar-fridges/wine-fridges/': {
     h1: 'Wine Fridges for Sale in Australia',
-    intro: 'Wine fridges hold bottles at a steady, cellar-style temperature. Choose a single zone model for one style of wine, or a dual zone model to store reds and whites at different temperatures. Check bottle capacity and bottle size before you buy.',
+    intro: 'Wine fridges hold bottles at a steady, cellar-style temperature. Choose a single zone model for one style of wine, or a dual zone model to store reds and whites at different temperatures. Check bottle capacity and bottle size before you buy. Brands include Vintec, Tefcold, Vestfrost and Schmick.',
+    guide: { href: '/guides/wine-fridge-for-sale-australia/', label: 'Read the wine fridge for sale guide' },
   },
   '/bar-fridges/kegerators-dispensers/': {
     h1: 'Kegerators & Keg Fridges for Sale',
