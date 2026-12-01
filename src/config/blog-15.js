@@ -88,14 +88,14 @@ Fitting out a venue or buying several units? Our [trade page](/trade/) covers mu
 Browse the full [bar freezers range](/bar-freezers/), the [under bar freezers](/bar-freezers/under-bar-freezers/) or the [glass door display freezers](/bar-freezers/glass-door-display-freezers/) to compare more models. Looking for something to chill drinks? See our [bar fridges](/bar-fridges/).`
   },
   {
-    title: "Tefcold vs Polar Commercial Fridges: Real Models Compared",
+    title: "Tefcold vs Polar: Real Prices and Warranty",
     slug: "tefcold-vs-polar-commercial-fridges",
     publishedAt: "18 November 2026",
     readTime: "7 min read",
     category: "Buying Guide",
     primaryKeyword: "tefcold vs polar",
     supportingKeywords: ["polar vs tefcold", "tefcold alternatives", "polar commercial fridge", "tefcold commercial fridge", "commercial refrigeration brands"],
-    excerpt: "Tefcold vs Polar for your venue? Compare real fridge and freezer models by size, price and listed detail, then get a free quote to your postcode.",
+    excerpt: "Tefcold vs Polar: see real fridge and freezer models side by side, with listed prices, sizes and warranty terms, then get a free quote.",
     faqs: [
       { q: "Is Tefcold or Polar better for a commercial kitchen?", a: "Neither wins on every job. Tefcold lists a far wider range, including many display and ice cream freezers. Polar lists fewer models, mostly back bar coolers and upright freezers. Match the model to your space and workload." },
       { q: "Which is cheaper, Tefcold or Polar?", a: "In the models compared here Polar back bar coolers list lower than Tefcold. For example the Polar GL013-A is $1,424 against $1,690 for the Tefcold BA31S-3. Sizes and doors differ, so compare model to model." },
@@ -141,7 +141,7 @@ Because the range is smaller, you have fewer choices on width and glass. Our [ba
 
 ## Tefcold alternatives and commercial refrigeration brands
 
-If neither brand fits, look at other commercial refrigeration brands before you decide. Skope suits heavy daily underbench use, and our [Tefcold vs Skope guide](/guides/tefcold-vs-skope-commercial-fridges/) compares them. Atosa and Hoshizaki are also listed, so see the [Atosa range](/brands/atosa/) and the [Hoshizaki range](/brands/hoshizaki/).
+If neither brand fits, look at other commercial refrigeration brands before you decide. Skope suits heavy daily underbench use, and our [Tefcold vs Skope guide](/guides/tefcold-vs-skope-commercial-fridges/) compares them. Atosa and Hoshizaki are also listed, so see the [Atosa range](/brands/atosa/) and the [Hoshizaki range](/brands/hoshizaki/). Foster is another option for under counter units, and our [Tefcold vs Foster guide](/guides/tefcold-vs-foster-commercial-fridges/) compares real models.
 
 When you compare brands, check these details on each product page:
 

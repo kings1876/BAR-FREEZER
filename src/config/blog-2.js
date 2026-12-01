@@ -2,14 +2,14 @@
 
 export const BLOG_2 = [
   {
-    title: "Kegerator Buying Guide Australia: Sizes, Taps and Gas",
+    title: "Kegerator Buying Guide Australia 2026",
     slug: "kegerator-buying-guide-australia",
     publishedAt: "20 October 2026",
     readTime: "7 min read",
     category: "Buying Guide",
     primaryKeyword: "kegerator",
     supportingKeywords: ["keg fridge", "kegerator fridge", "miniature kegerator", "refrigerator for kegerator", "beer tap"],
-    excerpt: "Buying a kegerator in Australia? Compare keg fridge sizes, taps, gas and cooling for home or venue, then get a free quote on the right model.",
+    excerpt: "Buying a kegerator in Australia? Compare real keg cooler sizes and prices, plus taps, couplers, gas and climate class, then get a free quote.",
     faqs: [
       { q: "What is the difference between a kegerator and a keg fridge?", a: "The terms are often used interchangeably. A kegerator is a fridge set up to store and dispense draught beer, while a keg fridge may simply be a fridge large enough to hold a keg." },
       { q: "What size keg will a kegerator hold?", a: "It depends on the model. Compact units take small kegs, while larger commercial cabinets take full-size kegs. Always check the internal dimensions and the keg sizes listed on the product page." },
@@ -30,6 +30,20 @@ A kegerator fridge and a keg fridge are often the same thing under two names, an
 
 Common keg sizes include 50 L, 30 L and the smaller 19 L Cornelius-style kegs used by home brewers. Not every unit takes every size, so confirm the internal height, width and depth against the keg you plan to use. If you are buying for a venue, think about how many different beers you want on tap at once, because each tap normally needs its own keg and line.
 
+## Kegerator size: real keg cooler models
+
+Keg capacity is the best way to size a kegerator. These Tefcold keg coolers list how many kegs each cabinet takes, with details shown as listed.
+
+| Model | Listed detail | Keg capacity | Price |
+| --- | --- | --- | --- |
+| Tefcold CKC2 | 98 L net, 555 mm wide | 2 x 20 L kegs | $1,060 |
+| [Tefcold CKC4](/product/tefcold-ckc4-keg-cooler/) | 189 L net, 880 mm wide | 4 x 20 L and 1 x 50 L | $1,410 |
+| [Tefcold CKC8](/product/tefcold-ckc8-keg-cooler/) | 359 L net, 1350 mm wide | 8 x 20 L and 2 x 50 L | $1,670 |
+| Tefcold CKC6 | 267 L net, 1110 mm wide | 6 x 20 L and 1 x 50 L | $4,340 |
+| Tefcold SKB-2 | 584 L net, 1060 mm wide | 8 x 20 L, 4 x 30 L and 2 x 50 L | $8,620 |
+
+Price does not rise in a straight line with capacity, so compare keg counts as well as dollars. We list 23 kegerators and keg coolers, mostly from Tefcold, in our [kegerators and dispensers](/bar-fridges/kegerators-dispensers/) category.
+
 ## Miniature kegerator for small spaces
 
 A miniature kegerator suits an apartment, a small home bar or a staff area. It takes smaller kegs and has a smaller footprint, so it is easier to place and cheaper to run. The trade-off is fewer pours between changes and less flexibility on keg size. If you drink a lot of draught, a bigger unit may suit better.
@@ -49,6 +63,14 @@ Draught beer is best served cold and steady. A thermostat that holds temperature
 ## Gas, regulators and safety
 
 CO2 cylinders are heavy and must be secured upright. Use a regulator set to the pressure recommended for your beer, and check for leaks with soapy water rather than a flame. Store spare cylinders safely and keep them out of direct heat. If you are unsure about gas fittings, ask a qualified supplier.
+
+## Coupler types and climate class
+
+A coupler connects the keg to the gas and beer line. In Australia, A-type and D-type couplers are the two you will meet most often, so match the coupler to your keg supplier before you buy a regulator or tap.
+
+Climate class matters in a hot garage or outdoor bar. The Tefcold CKC2, CKC4, CKC6 and CKC8 list climate class 4, which is tested at 30 degrees ambient. If your space runs hotter, ask us before you order.
+
+Cabinets such as the CKC range stand alone, while machine cooling units such as the SKB-MU are fitted into a cool room or cabinet. Check which style your setup needs.
 
 ## Home use or venue use
 

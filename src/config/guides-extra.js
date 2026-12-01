@@ -11,8 +11,14 @@ const CORE_POSTS = [
     publishedAt: "19 October 2026",
     readTime: "6 min read",
     category: "Buying Guide",
-    excerpt: "A bar fridge freezer combines a drinks fridge and a small freezer in one cabinet. Here is how to choose the right size, check the freezer rating and decide between a combination unit and separate appliances.",
+    excerpt: "Does a bar fridge have a freezer? Some do, usually a small compartment. See how to choose the size, check the freezer rating and compare real models.",
     content: `A bar fridge freezer puts a fridge compartment and a freezer compartment in one cabinet. It suits home bars, small venues and any space where there is room for one appliance but not two. This guide explains how combination units differ from separate fridges and freezers, and what to check before you buy.
+
+## Does a bar fridge have a freezer?
+
+Some do. Many small bar fridges include a freezer compartment, but it is often only large enough for ice trays. Check the listed temperature range, because a compartment that cannot hold food frozen is not a true freezer. Commercial bar fridges are usually fridge only.
+
+If you need real frozen storage, look at a combination unit or a separate freezer. We list 15 combination fridge-freezers from $1,449 to $6,844 in our [combination fridge-freezers](/bar-fridges/combination-fridge-freezers/) category. Our [under counter fridge freezer guide](/guides/under-counter-fridge-freezer-for-sale-australia/) compares real models.
 
 ## What is a bar fridge freezer?
 
