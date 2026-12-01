@@ -48,6 +48,7 @@ export const CATEGORY_COPY: Record<string, { h1: string; intro: string; guide?: 
   '/bar-freezers/upright-commercial-freezers/': {
     h1: 'Commercial Upright Freezers for Sale',
     intro: 'Upright commercial freezers store frozen stock vertically and take up less floor space than a chest freezer. Compare 1, 2 and 3 door models by capacity, width and brand.',
+    guide: { href: '/guides/best-commercial-upright-freezer-australia/', label: 'Read the best commercial upright freezer guide' },
   },
   '/accessories-parts/ice-machines-storage/': {
     h1: 'Commercial Ice Makers for Sale',

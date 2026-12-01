@@ -386,6 +386,6 @@ Measure the doorway, the route and the final spot, and confirm the power supply 
 - Ask about delivery and installation options
 - Compare finance options on our [finance page](/finance/)
 
-For a multi-unit order or fit-out, send details through the [quote form](/quote/). You can also compare options with our [bar freezers](/bar-freezers/) range.`
+If you have chosen an upright, our [best commercial upright freezer guide](/guides/best-commercial-upright-freezer-australia/) compares real models side by side. For a multi-unit order or fit-out, send details through the [quote form](/quote/). You can also compare options with our [bar freezers](/bar-freezers/) range.`
   }
 ];

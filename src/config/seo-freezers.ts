@@ -2,7 +2,7 @@
 // Titles are final (60 characters or fewer, no suffix is added). Descriptions are 110-158 characters.
 // General buying information only; no unverified claims.
 type Meta = { title: string; description: string };
-type Copy = { h1: string; intro: string };
+type Copy = { h1: string; intro: string; guide?: { href: string; label: string } };
 
 export const FREEZER_META: Record<string, Meta> = {
   '/bar-freezers/under-bar-freezers/': {
@@ -223,6 +223,7 @@ export const FREEZER_COPY: Record<string, Copy> = {
   '/bar-freezers/clearance-ex-display/': {
     h1: 'Ex-Display & Clearance Freezers for Sale',
     intro: 'Browse ex-display and refurbished commercial freezers. Each listing shows its condition, so check the description and warranty details before you order.',
+    guide: { href: '/guides/ex-display-freezer-for-sale-australia/', label: 'Read the ex-display freezer buying guide' },
   },
   '/bar-freezers/clearance-ex-display/ex-display/': {
     h1: 'Ex-Display Freezers for Sale',
