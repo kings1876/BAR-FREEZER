@@ -57,7 +57,7 @@ Compare the wider range in our [commercial fridge guide](/guides/commercial-frid
 
 ## FED upright freezer: bulk frozen storage
 
-A FED upright freezer stores a lot in a small footprint. We list 12 upright commercial freezers, from the 650 litre XURF650SFV to the 1236 litre XURF1200SFV. Browse the [upright commercial freezers](/bar-freezers/upright-commercial-freezers/) category to compare more.
+A FED upright freezer stores a lot in a small footprint. We list 12 upright commercial freezers, from the 650 litre XURF650SFV to the 1236 litre XURF1200SFV. Browse the [upright commercial freezers](/bar-freezers/upright-commercial-freezers/) category to compare more. Ex-display units are listed too, such as the [ex-display XURF600SFV](/product/ex-display-f-e-d-fed-x-s-s-single-full-door-upright-freezer-xurf600sfv-qld304/) at 600 litres for $2,435.
 
 Our [commercial freezer guide](/guides/commercial-freezer-for-sale-upright-vs-chest/) explains when a chest suits you better. Before you order, check these details on each product page:
 

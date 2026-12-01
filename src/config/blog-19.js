@@ -37,7 +37,7 @@ Here is a Williams fridge for sale at each price point we list. These listings c
 | Williams Topaz Compact LTM1SSHC | Compact under bar freezer | 120 L, 600 mm wide | $2,293 |
 | [Williams Cameo Remote C2R](/product/williams-cameo-remote-c2r/) | Double door under bar fridge | 420 L, 1292 mm wide, +1 to +4 °C | $3,920 |
 | Williams Topaz Undercounter HTU2GBHC | Double door under bar fridge | 260 L, 1300 mm wide | $3,976 |
-| Williams Boronia B3UHC | Triple door under bar fridge | 560 L, 2189 mm wide, +1 to +4 °C | $4,550 |
+| [Williams Boronia B3UHC](/product/williams-boronia-b3uhc/) | Triple door under bar fridge | 560 L, 2189 mm wide, +1 to +4 °C | $4,550 |
 | [Williams Garnet G2](/product/williams-garnet-g2/) | Upright freezer, double door | 1270 L, 1400 mm wide, -18 to -22 °C | $4,560 |
 | [Williams Boronia B4UHC](/product/williams-boronia-b4uhc/) | Triple door under bar fridge | 760 L, 2775 mm wide, +1 to +4 °C | $8,010 |
 
@@ -141,7 +141,7 @@ Insulated ice bins and top kits are listed alongside the machines, so you can bu
 
 ## Hoshizaki flake ice maker: for food display and packing
 
-A Hoshizaki flake ice maker suits food display, seafood and packing, where soft ice moulds around the product. The FM-1000AKE is listed at 890 kg for $17,709, so it suits high volume sites. Nugget versions in the FM range are listed too.
+A Hoshizaki flake ice maker suits food display, seafood and packing, where soft ice moulds around the product. The FM-1000AKE is listed at 890 kg for $17,709, so it suits high volume sites. Nugget versions in the FM range are listed too, and the self contained [FM-120KE-HC](/product/hoshizaki-fm-120ke-hc-105kg-flake-ice-maker-self-contained/) is listed at 105 kg and 640 mm wide for $6,851.
 
 If you also need cold storage, compare our [under bar freezers](/bar-freezers/under-bar-freezers/) and the full [bar freezers range](/bar-freezers/).
 

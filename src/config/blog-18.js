@@ -135,7 +135,7 @@ Price rises with capacity and door count. The CS102-A and CS103-A list the same 
 
 ## Polar back bar cooler: built to show bottles
 
-A Polar back bar cooler sits behind the bar and keeps drinks visible. Polar lists double solid door and double or four door glass layouts, so you can choose between hidden storage and display.
+A Polar back bar cooler sits behind the bar and keeps drinks visible. Polar lists double solid door and double or four door glass layouts, so you can choose between hidden storage and display. The three door [UA022-A](/product/polar-ua022-a-polar-u-series-back-bar-cooler-3-door-display-ua022-a/) is listed at 355 litres for $3,477.
 
 For more detail on how these coolers compare, read our [bottle cooler buying guide](/guides/bottle-cooler-buying-guide-1-2-3-4-door/). If you are weighing Polar against another trade brand, our [Tefcold vs Polar comparison](/guides/tefcold-vs-polar-commercial-fridges/) lines up real models.
 
