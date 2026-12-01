@@ -30,6 +30,12 @@ A kegerator fridge and a keg fridge are often the same thing under two names, an
 
 Common keg sizes include 50 L, 30 L and the smaller 19 L Cornelius-style kegs used by home brewers. Not every unit takes every size, so confirm the internal height, width and depth against the keg you plan to use. If you are buying for a venue, think about how many different beers you want on tap at once, because each tap normally needs its own keg and line.
 
+## Homebrew or commercial kegs
+
+Homebrew kegs, usually 19 L Cornelius style, have separate gas and liquid posts. Commercial kegs in 50 L, 30 L and 20 L sizes use couplers, so know which you will run before you shop.
+
+A CO2 cylinder is usually bought separately, so check what any kit includes. Cooling units also need airflow, so leave the clearance the manual asks for, and expect a little more noise than a domestic fridge.
+
 ## Kegerator size: real keg cooler models
 
 Keg capacity is the best way to size a kegerator. These Tefcold keg coolers list how many kegs each cabinet takes, with details shown as listed.

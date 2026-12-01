@@ -102,7 +102,9 @@ Browse our [Tefcold range](/brands/tefcold/), our [Skope range](/brands/skope/),
       { q: "Is a dual zone wine fridge worth the extra cost?", a: "It is if you keep whites and reds together. The Tefcold TFW200-2F is listed with +5 to +10 and +10 to +18 degree zones at $1,610. A single zone suits one style of wine." },
       { q: "Which wine fridge brands do you list?", a: "We list Tefcold, Vestfrost, Vintec, Husky, Schmick, Electrolux, Liebherr, Hisense and Williams, among others. Each product page shows the size and listed temperature range where the maker publishes them." },
       { q: "Can I put a wine fridge under a bench?", a: "Yes, if it is built for it. Under bench models such as the Vintec VWD050SBB-X are listed at 595 mm wide and 820 mm high. Check the opening and leave room for airflow." },
-      { q: "How do I get a quote on a wine fridge?", a: "Send the model, your opening size and your postcode through the quote form. We reply with the listed price and freight, and you can order online once you are happy." }
+      { q: "How do I get a quote on a wine fridge?", a: "Send the model, your opening size and your postcode through the quote form. We reply with the listed price and freight, and you can order online once you are happy." },
+      { q: "Can I use a normal fridge as a wine fridge?", a: "A normal fridge runs colder than wine needs and has no vibration or UV control, so it suits short term chilling only. For storing bottles, a wine fridge holds a steadier 12 to 18 degree range." },
+      { q: "What is the difference between a wine fridge and a bar fridge?", a: "A wine fridge holds steadier, warmer temperatures with low vibration and often UV-protective glass. A bar fridge chills drinks colder for service. A dual zone wine fridge can do both jobs in one cabinet." }
     ],
     content: `Choosing the best wine fridge starts with how you drink and where it will sit. This guide gives a wine fridge comparison built on real models from our range, with listed sizes, temperature ranges and prices, and explains how to get a free quote. Every price is the listed price in Australian dollars including GST.
 
@@ -139,6 +141,14 @@ The best wine fridges are the ones matched to a job. Here are real picks from ou
 - UV protection: 21 of our wine fridges mention UV in their listing, including the Vintec VWD175FAB-X at $5,500
 
 Check each product page for the listed temperature range before you choose.
+
+## Wine fridge temperature and cooling type
+
+Many guides suggest storing wine between 12 and 18 degrees Celsius, then serving sparkling and light whites cooler and full-bodied reds warmer. A dual zone wine fridge lets you set both ends in one cabinet.
+
+Cooling type also matters. A compressor model holds its temperature better in a warm room, while a thermoelectric model is quieter but more sensitive to room temperature. Check the listing for the cooling type before you buy.
+
+By price, 22 of our 63 wine fridges are under $2,000, 21 sit between $2,000 and $5,000 and 20 are above $5,000.
 
 ## Best dual zone wine fridge for mixed collections
 

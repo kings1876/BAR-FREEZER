@@ -66,6 +66,14 @@ An upright bar freezer stores more in a smaller footprint. The Tefcold UFFS371SD
 
 Leave room for air around any freezer, because heat reduces performance. Our [ventilation and clearance guide](/guides/bar-fridge-ventilation-clearance-guide/) shows what to allow.
 
+## Bar freezer features: cooling, defrost and climate class
+
+Most listings tell you what a bar freezer is, but not how it behaves. Our product pages show the specs that decide upkeep and running cost.
+
+Of the bar freezers that state a cooling type, 131 are static, 64 are ventilated and one is fan assisted. On defrost, 121 list manual and 80 list automatic, so check which you are buying, because manual defrost means switching the unit off to clear ice.
+
+Climate class shows the room a freezer is tested for. Class 4 is the most common at 106 models, then class 5 at 56 and class 7 at 31, and a higher class suits a hotter space. Of our 524 bar freezers, 87 state a warranty term in their specifications, so ask us for the rest.
+
 ## Shop the freezer range
 
 Everything above sits inside our [bar freezers shop](/bar-freezers/). Go straight to the group that fits:
