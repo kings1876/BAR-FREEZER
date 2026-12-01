@@ -314,6 +314,11 @@ export const CategoryPage: React.FC = () => {
                   : 'Match the part number or model to your equipment before you order, and check the size, voltage and finish where they apply. If you are unsure which part fits, send us the model and serial number from the data plate and we will help you find the right item.'}
                 {' '}Specifications are published as supplied by the manufacturer or supplier, so open any product page to check dimensions, power, refrigerant and warranty before you order. Compare two or three models side by side with the compare tool if you are choosing between similar sizes. Prices include GST, delivery is quoted to your postcode, and you can <Link href="/quote/" className="text-cyan-700 font-semibold">request a quote</Link> for several units.
               </p>
+              {currentPath === '/bar-freezers/' && (
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  Not sure where to start? Read our <Link href="/guides/best-bar-freezer-australia-compared/" className="underline">best bar freezer comparison</Link>, the <Link href="/guides/bar-freezer-for-sale-australia/" className="underline">bar freezer for sale guide</Link> with real models and prices, and the <Link href="/guides/under-bar-freezer-glass-vs-solid-door-guide/" className="underline">glass vs solid door guide</Link>. You can also <Link href="/quote/" className="underline">request a free quote</Link>.
+                </p>
+              )}
             </section>
 
             <RelatedSearches
