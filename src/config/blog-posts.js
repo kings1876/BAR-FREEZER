@@ -22,5 +22,6 @@ import { BLOG_20 } from './blog-20.js';
 import { BLOG_21 } from './blog-21.js';
 import { BLOG_22 } from './blog-22.js';
 import { BLOG_23 } from './blog-23.js';
+import { BLOG_24 } from './blog-24.js';
 
-export const BLOG_POSTS = [...BLOG_1, ...BLOG_2, ...BLOG_3, ...BLOG_4, ...BLOG_5, ...BLOG_6, ...BLOG_7, ...BLOG_8, ...BLOG_9, ...BLOG_10, ...BLOG_11, ...BLOG_12, ...BLOG_13, ...BLOG_14, ...BLOG_15, ...BLOG_16, ...BLOG_17, ...BLOG_18, ...BLOG_19, ...BLOG_20, ...BLOG_21, ...BLOG_22, ...BLOG_23];
+export const BLOG_POSTS = [...BLOG_1, ...BLOG_2, ...BLOG_3, ...BLOG_4, ...BLOG_5, ...BLOG_6, ...BLOG_7, ...BLOG_8, ...BLOG_9, ...BLOG_10, ...BLOG_11, ...BLOG_12, ...BLOG_13, ...BLOG_14, ...BLOG_15, ...BLOG_16, ...BLOG_17, ...BLOG_18, ...BLOG_19, ...BLOG_20, ...BLOG_21, ...BLOG_22, ...BLOG_23, ...BLOG_24];
