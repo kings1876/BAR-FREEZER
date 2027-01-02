@@ -33,5 +33,6 @@ import { BLOG_31 } from './blog-31.js';
 import { BLOG_32 } from './blog-32.js';
 import { BLOG_33 } from './blog-33.js';
 import { BLOG_34 } from './blog-34.js';
+import { BLOG_35 } from './blog-35.js';
 
-export const BLOG_POSTS = [...BLOG_1, ...BLOG_2, ...BLOG_3, ...BLOG_4, ...BLOG_5, ...BLOG_6, ...BLOG_7, ...BLOG_8, ...BLOG_9, ...BLOG_10, ...BLOG_11, ...BLOG_12, ...BLOG_13, ...BLOG_14, ...BLOG_15, ...BLOG_16, ...BLOG_17, ...BLOG_18, ...BLOG_19, ...BLOG_20, ...BLOG_21, ...BLOG_22, ...BLOG_23, ...BLOG_24, ...BLOG_25, ...BLOG_26, ...BLOG_27, ...BLOG_28, ...BLOG_29, ...BLOG_30, ...BLOG_31, ...BLOG_32, ...BLOG_33, ...BLOG_34];
+export const BLOG_POSTS = [...BLOG_1, ...BLOG_2, ...BLOG_3, ...BLOG_4, ...BLOG_5, ...BLOG_6, ...BLOG_7, ...BLOG_8, ...BLOG_9, ...BLOG_10, ...BLOG_11, ...BLOG_12, ...BLOG_13, ...BLOG_14, ...BLOG_15, ...BLOG_16, ...BLOG_17, ...BLOG_18, ...BLOG_19, ...BLOG_20, ...BLOG_21, ...BLOG_22, ...BLOG_23, ...BLOG_24, ...BLOG_25, ...BLOG_26, ...BLOG_27, ...BLOG_28, ...BLOG_29, ...BLOG_30, ...BLOG_31, ...BLOG_32, ...BLOG_33, ...BLOG_34, ...BLOG_35];
